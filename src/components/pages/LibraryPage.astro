@@ -1,0 +1,50 @@
+---
+---
+<section class="page" id="page-library">
+  <header class="library-header">
+    <div class="container">
+      <h1 class="catalog-header__title">📚 Mi Biblioteca</h1>
+      <p class="catalog-header__subtitle">Tu colección personal de libros organizada y a tu medida</p>
+    </div>
+  </header>
+  <div class="section">
+    <div class="container">
+      <div class="library-stats" id="libraryStats">
+        <div class="library-stat"><div class="library-stat__icon">📖</div><div class="library-stat__num" id="statRead">0</div><div class="library-stat__label">Leídos</div></div>
+        <div class="library-stat"><div class="library-stat__icon">🔖</div><div class="library-stat__num" id="statReading">0</div><div class="library-stat__label">Leyendo</div></div>
+        <div class="library-stat"><div class="library-stat__icon">📋</div><div class="library-stat__num" id="statPending">0</div><div class="library-stat__label">Pendientes</div></div>
+        <div class="library-stat"><div class="library-stat__icon">❤️</div><div class="library-stat__num" id="statFav">0</div><div class="library-stat__label">Favoritos</div></div>
+      </div>
+
+      <div class="reading-goal" id="readingGoalCard">
+        <div class="reading-goal__info">
+          <h3 class="reading-goal__title">🎯 Meta de lectura 2024</h3>
+          <p class="reading-goal__subtitle" id="goalSubtitle">Llevas 0 de 52 libros este año. ¡Sigue así!</p>
+          <div class="reading-goal__bar">
+            <div class="reading-goal__fill" id="goalFill" style="width:0%"></div>
+          </div>
+        </div>
+        <div class="reading-goal__stats">
+          <div class="reading-goal__num" id="goalNum">0%</div>
+          <div class="reading-goal__label">completado</div>
+        </div>
+      </div>
+
+      <div class="library-tabs">
+        <button class="library-tab active" onclick="switchLibraryTab('all',this)">📚 Todos</button>
+        <button class="library-tab" onclick="switchLibraryTab('reading',this)">🔖 Leyendo</button>
+        <button class="library-tab" onclick="switchLibraryTab('read',this)">✅ Leídos</button>
+        <button class="library-tab" onclick="switchLibraryTab('pending',this)">📋 Pendientes</button>
+        <button class="library-tab" onclick="switchLibraryTab('favorites',this)">❤️ Favoritos</button>
+      </div>
+
+      <div id="libraryGrid" class="library-grid"></div>
+
+      <div style="margin-top:var(--space-2xl);text-align:center;">
+        <button class="btn btn--secondary" onclick="navigateTo('catalog')">
+          ➕ Añadir más libros desde el catálogo
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

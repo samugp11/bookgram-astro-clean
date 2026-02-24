@@ -1,0 +1,178 @@
+---
+---
+<div class="profile-modal" id="profileModal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+  <div class="profile-modal__backdrop" onclick="closeProfileModal()"></div>
+  <div class="profile-modal__content">
+    <button class="profile-modal__close" onclick="closeProfileModal()" aria-label="Cerrar perfil">&times;</button>
+    <div id="profileModalBody"></div>
+  </div>
+</div>
+
+<!-- Edit Profile Modal -->
+<div class="edit-modal" id="editProfileModal" role="dialog" aria-modal="true">
+  <div class="edit-modal__backdrop" onclick="closeEditProfile()"></div>
+  <div class="edit-modal__content">
+    <div class="edit-modal__header">
+      <h3 class="edit-modal__title">✏️ Editar perfil</h3>
+      <button class="edit-modal__close" onclick="closeEditProfile()">&times;</button>
+    </div>
+    <div class="edit-modal__body">
+      <div class="avatar-picker">
+        <div class="avatar-picker__preview">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&h=200&fit=crop&crop=face" alt="Avatar actual" id="editAvatarPreview">
+        </div>
+        <div>
+          <p style="font-size:0.85rem;font-weight:600;color:var(--gray-700);margin-bottom:var(--space-sm);">Selecciona un avatar</p>
+          <div class="avatar-options" id="avatarOptions">
+            <div class="avatar-option selected" onclick="selectAvatar(this,'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&h=200&fit=crop&crop=face')">
+              <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&h=100&fit=crop&crop=face" alt="Avatar 1">
+            </div>
+            <div class="avatar-option" onclick="selectAvatar(this,'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face')">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Avatar 2">
+            </div>
+            <div class="avatar-option" onclick="selectAvatar(this,'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&h=200&fit=crop&crop=face')">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=face" alt="Avatar 3">
+            </div>
+            <div class="avatar-option" onclick="selectAvatar(this,'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop&crop=face')">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="Avatar 4">
+            </div>
+            <div class="avatar-option" onclick="selectAvatar(this,'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop&crop=face')">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face" alt="Avatar 5">
+            </div>
+            <div class="avatar-option" onclick="selectAvatar(this,'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&crop=face')">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="Avatar 6">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="editName">Nombre <span>*</span></label>
+        <input type="text" id="editName" class="form-input" placeholder="Tu nombre completo">
+      </div>
+      <div class="form-group">
+        <label for="editUsername">Nombre de usuario</label>
+        <input type="text" id="editUsername" class="form-input" placeholder="@tu_usuario">
+      </div>
+      <div class="form-group">
+        <label for="editBio">Biografía</label>
+        <textarea id="editBio" class="form-input" style="min-height:90px;" placeholder="Cuéntale a la comunidad sobre ti..."></textarea>
+      </div>
+      <div class="form-group">
+        <label for="editGoal">Meta de lectura anual</label>
+        <input type="number" id="editGoal" class="form-input" placeholder="52" min="1" max="500">
+      </div>
+    </div>
+    <div class="edit-modal__footer">
+      <button class="btn btn--ghost" onclick="closeEditProfile()">Cancelar</button>
+      <button class="btn btn--primary" onclick="saveProfile()">💾 Guardar cambios</button>
+    </div>
+  </div>
+</div>
+
+<!-- Settings Modal -->
+<div class="edit-modal" id="settingsModal" role="dialog" aria-modal="true">
+  <div class="edit-modal__backdrop" onclick="closeSettings()"></div>
+  <div class="edit-modal__content" style="max-width:520px">
+    <div class="edit-modal__header">
+      <h3 class="edit-modal__title">⚙️ Configuración</h3>
+      <button class="edit-modal__close" onclick="closeSettings()">&times;</button>
+    </div>
+    <div class="edit-modal__body">
+
+      <div class="settings-section">
+        <p class="settings-section__title">Apariencia</p>
+        <div class="settings-item">
+          <div class="settings-item__info">
+            <div class="settings-item__label">Tema oscuro</div>
+            <div class="settings-item__desc">Cambia entre modo claro y oscuro</div>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="settingDarkMode" onchange="toggleThemeFromSettings(this)">
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div class="settings-item">
+          <div class="settings-item__info">
+            <div class="settings-item__label">Idioma</div>
+            <div class="settings-item__desc">Idioma de la interfaz</div>
+          </div>
+          <select class="settings-select">
+            <option>Español</option>
+            <option>English</option>
+            <option>Français</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <p class="settings-section__title">Notificaciones</p>
+        <div class="settings-item">
+          <div class="settings-item__info">
+            <div class="settings-item__label">Novedades del catálogo</div>
+            <div class="settings-item__desc">Nuevos libros añadidos</div>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div class="settings-item">
+          <div class="settings-item__info">
+            <div class="settings-item__label">Actividad de la comunidad</div>
+            <div class="settings-item__desc">Cuando alguien te sigue o comenta</div>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div class="settings-item">
+          <div class="settings-item__info">
+            <div class="settings-item__label">Newsletter semanal</div>
+            <div class="settings-item__desc">Resumen de lecturas y novedades</div>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox">
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <p class="settings-section__title">Privacidad</p>
+        <div class="settings-item">
+          <div class="settings-item__info">
+            <div class="settings-item__label">Perfil público</div>
+            <div class="settings-item__desc">Tu perfil es visible para todos</div>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div class="settings-item">
+          <div class="settings-item__info">
+            <div class="settings-item__label">Mostrar biblioteca</div>
+            <div class="settings-item__desc">Otros usuarios ven tus libros</div>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="danger-zone">
+        <p class="danger-zone__title">⚠️ Zona de peligro</p>
+        <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;">
+          <button class="btn btn--sm" style="background:#FEF2F2;color:var(--accent-red);border:1px solid #FECACA;" onclick="showToast('🗑️ Función disponible próximamente','error')">Eliminar historial</button>
+          <button class="btn btn--sm btn--danger" onclick="showToast('❌ Función disponible próximamente','error')">Eliminar cuenta</button>
+        </div>
+      </div>
+    </div>
+    <div class="edit-modal__footer">
+      <button class="btn btn--ghost" onclick="closeSettings()">Cerrar</button>
+      <button class="btn btn--primary" onclick="saveSettings()">💾 Guardar</button>
+    </div>
+  </div>
+</div>

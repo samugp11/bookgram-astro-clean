@@ -1,0 +1,53 @@
+---
+---
+<section class="page" id="page-contact">
+  <header class="contact-header">
+    <div class="container">
+      <h1 class="catalog-header__title">📬 Contacto</h1>
+      <p class="catalog-header__subtitle">¿Tienes preguntas? Nos encantaría ayudarte</p>
+    </div>
+  </header>
+  <div class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <form class="contact-form" onsubmit="handleContact(event)">
+          <h2 style="font-family:var(--font-serif);font-size:1.4rem;color:var(--gray-900);margin-bottom:var(--space-xl);">Envíanos un mensaje</h2>
+          <div class="form-row">
+            <div class="form-group"><label for="contactName">Nombre <span>*</span></label><input type="text" id="contactName" class="form-input" placeholder="Tu nombre" required></div>
+            <div class="form-group"><label for="contactEmail">Email <span>*</span></label><input type="email" id="contactEmail" class="form-input" placeholder="tu@email.com" required></div>
+          </div>
+          <div class="form-group">
+            <label for="contactSubject">Asunto</label>
+            <select id="contactSubject" class="form-input" style="cursor:pointer">
+              <option value="">Selecciona un tema</option>
+              <option value="general">Consulta general</option>
+              <option value="sugerencia">Sugerencia de libro</option>
+              <option value="error">Reportar un error</option>
+              <option value="colaboracion">Colaboración</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="contactMessage">Mensaje <span>*</span></label><textarea id="contactMessage" class="form-input" placeholder="Escribe tu mensaje aquí..." required></textarea></div>
+          <button type="submit" class="btn btn--primary btn--lg" style="width:100%;">Enviar mensaje <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
+        </form>
+        <div class="contact-info">
+          <div class="contact-info-card"><div class="contact-info-card__icon contact-info-card__icon--purple">📧</div><div><h3 class="contact-info-card__title">Email</h3><p class="contact-info-card__text">hola@bookgram.com<br>soporte@bookgram.com</p></div></div>
+          <div class="contact-info-card"><div class="contact-info-card__icon contact-info-card__icon--pink">📱</div><div><h3 class="contact-info-card__title">Teléfono</h3><p class="contact-info-card__text">+34 900 123 456<br>Lun-Vie: 9:00 - 18:00</p></div></div>
+          <div class="contact-info-card"><div class="contact-info-card__icon contact-info-card__icon--blue">📍</div><div><h3 class="contact-info-card__title">Ubicación</h3><p class="contact-info-card__text">Calle Gran Vía 42, 3ª planta<br>28013 Madrid, España</p></div></div>
+          <div class="contact-info-card"><div class="contact-info-card__icon contact-info-card__icon--green">💬</div><div><h3 class="contact-info-card__title">Redes Sociales</h3><p class="contact-info-card__text">@BookGram en todas las plataformas</p></div></div>
+          <div class="contact-map"><span>🗺️ Mapa interactivo · Madrid, España</span></div>
+        </div>
+      </div>
+      <div class="faq-section">
+        <div class="section-header"><span class="section-label">❓ FAQ</span><h2 class="section-title">Preguntas frecuentes</h2></div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">¿Cómo puedo crear mi biblioteca personal?<span class="faq-question__icon">+</span></button><div class="faq-answer"><p>Simplemente regístrate de forma gratuita y podrás empezar a agregar libros a tu biblioteca. Puedes organizarlos por categorías como "Leídos", "Leyendo" y "Pendientes".</p></div></div>
+          <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">¿Es gratuito unirse a la comunidad?<span class="faq-question__icon">+</span></button><div class="faq-answer"><p>¡Sí! BookGram es completamente gratuito. Puedes crear tu perfil, escribir reseñas, unirte a clubes y participar en retos sin ningún costo.</p></div></div>
+          <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">¿Puedo sugerir libros para el catálogo?<span class="faq-question__icon">+</span></button><div class="faq-answer"><p>¡Por supuesto! Usa nuestro formulario de contacto seleccionando "Sugerencia de libro" o envíanos un email. Revisamos todas las sugerencias semanalmente.</p></div></div>
+          <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">¿Cómo funcionan los retos de lectura?<span class="faq-question__icon">+</span></button><div class="faq-answer"><p>Los retos son desafíos mensuales o anuales donde te propones leer cierta cantidad de libros o explorar nuevos géneros. Al completarlos ganas insignias para tu perfil.</p></div></div>
+          <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">¿Puedo crear mi propio club de lectura?<span class="faq-question__icon">+</span></button><div class="faq-answer"><p>Sí, cualquier miembro puede crear un club de lectura. Solo necesitas darle un nombre, descripción y elegir si será público o privado. ¡Invita a tus amigos!</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

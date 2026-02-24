@@ -1,0 +1,39 @@
+---
+---
+<nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
+  <div class="container navbar__inner">
+    <a href="#" class="navbar__logo" onclick="navigateTo('home')" aria-label="BookGram - Inicio">
+      <span class="navbar__logo-icon">📚</span>
+      BookGram
+    </a>
+    <ul class="navbar__menu" role="menubar">
+      <li><a class="navbar__link active" data-page="home" onclick="navigateTo('home')" role="menuitem" tabindex="0">Inicio</a></li>
+      <li><a class="navbar__link" data-page="catalog" onclick="navigateTo('catalog')" role="menuitem" tabindex="0">Catálogo</a></li>
+      <li><a class="navbar__link" data-page="library" onclick="navigateTo('library')" role="menuitem" tabindex="0">Mi Biblioteca</a></li>
+      <li><a class="navbar__link" data-page="blog" onclick="navigateTo('blog')" role="menuitem" tabindex="0">Blog</a></li>
+      <li><a class="navbar__link" data-page="community" onclick="navigateTo('community')" role="menuitem" tabindex="0">Comunidad</a></li>
+      <li><a class="navbar__link" data-page="contact" onclick="navigateTo('contact')" role="menuitem" tabindex="0">Contacto</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <button class="theme-toggle" onclick="toggleTheme()" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
+      <button class="navbar__search-btn" onclick="toggleSearch()" aria-label="Buscar libros">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      </button>
+      <div class="navbar__avatar" id="navAvatar" onclick="openProfile(0)" title="Ver mi perfil">
+        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=80&h=80&fit=crop&crop=face" alt="Mi perfil" id="navAvatarImg" loading="lazy" width="36" height="36">
+      </div>
+      <button class="navbar__toggle" id="mobileToggle" onclick="toggleMobile()" aria-label="Menú móvil">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a class="mobile-menu__link active" data-page="home" onclick="navigateTo('home')">🏠 Inicio</a>
+  <a class="mobile-menu__link" data-page="catalog" onclick="navigateTo('catalog')">📖 Catálogo</a>
+  <a class="mobile-menu__link" data-page="library" onclick="navigateTo('library')">📚 Mi Biblioteca</a>
+  <a class="mobile-menu__link" data-page="blog" onclick="navigateTo('blog')">✍️ Blog</a>
+  <a class="mobile-menu__link" data-page="community" onclick="navigateTo('community')">👥 Comunidad</a>
+  <a class="mobile-menu__link" data-page="contact" onclick="navigateTo('contact')">📬 Contacto</a>
+</div>

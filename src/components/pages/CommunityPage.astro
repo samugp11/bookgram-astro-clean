@@ -1,0 +1,30 @@
+---
+---
+<section class="page" id="page-community">
+  <header class="community-header">
+    <div class="container">
+      <h1 class="catalog-header__title">👥 Comunidad de Lectores</h1>
+      <p class="catalog-header__subtitle">Conecta, comparte y crece con miles de lectores apasionados</p>
+    </div>
+  </header>
+  <div class="section">
+    <div class="container">
+      <div class="community-stats">
+        <div class="community-stat-card"><div class="community-stat-card__icon">👥</div><div class="community-stat-card__number">12,847</div><div class="community-stat-card__label">Miembros activos</div></div>
+        <div class="community-stat-card"><div class="community-stat-card__icon">📚</div><div class="community-stat-card__number">45,293</div><div class="community-stat-card__label">Libros leídos</div></div>
+        <div class="community-stat-card"><div class="community-stat-card__icon">⭐</div><div class="community-stat-card__number">8,541</div><div class="community-stat-card__label">Reseñas escritas</div></div>
+        <div class="community-stat-card"><div class="community-stat-card__icon">🏆</div><div class="community-stat-card__number">156</div><div class="community-stat-card__label">Retos completados</div></div>
+      </div>
+      <div class="community-tabs">
+        <button class="community-tab active" onclick="switchTab('members',this)">👤 Miembros</button>
+        <button class="community-tab" onclick="switchTab('activity',this)">📢 Actividad</button>
+        <button class="community-tab" onclick="switchTab('challenges',this)">🏆 Retos</button>
+        <button class="community-tab" onclick="switchTab('clubs',this)">📖 Clubes</button>
+      </div>
+      <div class="tab-content active" id="tab-members"><div class="users-grid" id="usersGrid"></div></div>
+      <div class="tab-content" id="tab-activity"><div class="activity-feed" id="activityFeed"></div></div>
+      <div class="tab-content" id="tab-challenges"><div class="challenges-grid" id="challengesGrid"></div></div>
+      <div class="tab-content" id="tab-clubs"><div class="users-grid" id="clubsGrid"></div></div>
+    </div>
+  </div>
+</section>
